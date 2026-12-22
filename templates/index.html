@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Resume Analyzer</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>AI Resume Analyzer</h1>
+        <p>Upload your resume (PDF) to get instant AI feedback.</p>
+
+        <form id="resume-form">
+            <input type="file" id="resume-file" accept=".pdf" required>
+            <button type="submit">Analyze Resume</button>
+        </form>
+
+        <div id="loading" class="hidden">Analyzing... please wait.</div>
+
+        <div id="result" class="hidden">
+            <h2>Results</h2>
+
+            <div class="score-row">
+                <span class="score-num" id="r-score"></span>
+                <span class="score-max">/ 100</span>
+            </div>
+
+            <p><strong>Candidate</strong> <span id="r-name"></span></p>
+            <p><strong>Summary</strong> <span id="r-summary"></span></p>
+
+            <h3>Skills Found</h3>
+            <ul id="r-skills"></ul>
+
+            <h3>Missing / Weak Areas</h3>
+            <ul id="r-weak"></ul>
+
+            <h3>Suggestions</h3>
+            <ul id="r-suggestions"></ul>
+        </div>
+    </div>
+
+    <script src="/static/js/script.js"></script>
+</body>
+</html>
